@@ -1,0 +1,6 @@
+Rank,ID,User story,Points,Iteration
+1,US1,"As a hungry shopper, I want to see restaurants that deliver to my address, so that I only choose ones I can order from.",5,1
+2,US2,"As a customer, I want to add dishes to a cart, so that I can order them together.",5,1
+3,US3,"As a customer, I want to see the full bill before paying, so that there are no surprise charges.",3,1
+4,US4,"As a customer, I want to pay and get a confirmation, so that I know my order is placed.",8,2
+5,US5,"As a customer, I want to track my order, so that I know when it will arrive.",5,2

@@ -1,0 +1,7 @@
+Field,UC01: Place a food order
+Actor,"Customer. Supporting: payment gateway, restaurant"
+Precondition,"Logged in, serviceable address selected"
+Main flow,1. Open food tab; 2. Pick restaurant; 3. Add dishes; 4. Review bill; 5. Pay; 6. Restaurant accepts; 7. Confirmation shown
+Alternate,3a. Dish from another restaurant: keep or replace cart
+Exceptions,"3b. Item out of stock: block it and say why; 5a. Payment fails: keep cart, allow retry; 6a. Restaurant rejects: cancel and refund"
+Postcondition,Order recorded and visible in tracking

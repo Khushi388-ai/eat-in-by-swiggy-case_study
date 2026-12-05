@@ -1,0 +1,9 @@
+Req ID,Requirement
+FR1,The system shall list only restaurants that serve the selected address.
+FR2,The system shall limit a cart to one restaurant.
+FR3,The system shall show an itemised bill before payment.
+FR4,The system shall create an order only after payment is confirmed (prepaid scope).
+FR5,The system shall display the current order status.
+NFR1,Performance: the restaurant list should load within 3 seconds on 4G.
+NFR2,Reliability: a retried payment must not create a duplicate order.
+NFR3,Security: card data must be handled by a compliant payment gateway.

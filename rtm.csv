@@ -1,0 +1,9 @@
+Req,Story,Use case step,Test case
+FR1,US1,1-2,TC01 Unserviceable restaurant is hidden
+FR2,US2,"3, 3a",TC02 Second restaurant prompts choice
+FR3,US3,4,TC03 Bill lines add up to total
+FR4,US4,"5-7, 5a",TC04 Failed payment creates no order
+FR5,US5,7,TC05 Status change appears
+NFR1,US1,1,TC06 List load time on 4G
+NFR2,US4,5a,TC07 Retry creates one order only
+NFR3,US4,5,TC08 No card data stored by app

@@ -1,0 +1,6 @@
+Story,Acceptance criteria (Given / When / Then)
+US1,"Given a saved address, when I open the food tab, then only restaurants serving that address are listed."
+US2,"Given my cart has items from one restaurant, when I add from another, then I am asked to keep or replace the cart."
+US3,"Given items in the cart, when I open checkout, then item total, fees, taxes and amount payable are shown."
+US4,"Given a payment fails, when I return to checkout, then the cart is kept and I can retry."
+US5,"Given a confirmed order, when its status changes, then the tracking screen shows the new status."
